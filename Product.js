@@ -11,7 +11,7 @@ const products = [
     priceINR: 2500,
     dimensions: "18 x 22",
     dimensionUnit: "inches",
-    image: "images/1000708992.jpg",
+    image: "images/products/1000708992.jpg",
     category: "Pichwai"
   },
   {
@@ -20,7 +20,7 @@ const products = [
     priceINR: 10000,
     dimensions: "18 x 22",
     dimensionUnit: "inches",
-    image: "images/1000708993.jpg",
+    image: "images/products/1000708993.jpg",
     category: "Pichwai"
   },
   {
@@ -29,7 +29,7 @@ const products = [
     priceINR: 6000,
     dimensions: "18 x 22",
     dimensionUnit: "inches",
-    image: "images/1000708994.jpg",
+    image: "images/products/1000708994.jpg",
     category: "Pichwai"
   },
   {
@@ -38,7 +38,7 @@ const products = [
     priceINR: 15000,
     dimensions: "18 x 24",
     dimensionUnit: "inches",
-    image: "images/1000708995.jpg",
+    image: "images/products/1000708995.jpg",
     category: "Pichwai"
   },
   {
@@ -47,7 +47,7 @@ const products = [
     priceINR: 16000,
     dimensions: "8 x 10",
     dimensionUnit: "inches",
-    image: "images/1000708996.jpg",
+    image: "images/products/1000708996.jpg",
     category: "Pichwai"
   },
   {
@@ -56,7 +56,7 @@ const products = [
     priceINR: 45000,
     dimensions: "2 x 3",
     dimensionUnit: "metres",
-    image: "images/1000708997.jpg",
+    image: "images/products/1000708997.jpg",
     category: "Pichwai"
   },
   {
@@ -65,7 +65,7 @@ const products = [
     priceINR: 15000,
     dimensions: "18 x 24",
     dimensionUnit: "inches",
-    image: "images/1000708998.jpg",
+    image: "images/products/1000708998.jpg",
     category: "Pichwai"
   },
   {
@@ -74,7 +74,7 @@ const products = [
     priceINR: 17000,
     dimensions: "18 x 24",
     dimensionUnit: "inches",
-    image: "images/1000708999.jpg",
+    image: "images/products/1000708999.jpg",
     category: "Pichwai"
   },
   {
@@ -83,7 +83,7 @@ const products = [
     priceINR: 20000,
     dimensions: "18 x 24",
     dimensionUnit: "inches",
-    image: "images/1000709000.jpg",
+    image: "images/products/1000709000.jpg",
     category: "Pichwai"
   },
   {
@@ -92,7 +92,7 @@ const products = [
     priceINR: 14000,
     dimensions: "18 x 24",
     dimensionUnit: "inches",
-    image: "images/1000709001.jpg",
+    image: "images/products/1000709001.jpg",
     category: "Pichwai"
   },
   {
@@ -101,7 +101,7 @@ const products = [
     priceINR: 70000,
     dimensions: "2 x 3",
     dimensionUnit: "metres",
-    image: "images/1000709002.jpg",
+    image: "images/products/1000709002.jpg",
     category: "Pichwai"
   },
   {
@@ -110,7 +110,7 @@ const products = [
     priceINR: 8000,
     dimensions: "10 x 14",
     dimensionUnit: "inches",
-    image: "images/1000709003.jpg",
+    image: "images/products/1000709003.jpg",
     category: "Pichwai"
   },
   {
@@ -119,7 +119,7 @@ const products = [
     priceINR: 18000,
     dimensions: "27 x 16",
     dimensionUnit: "inches",
-    image: "images/1000709004.jpg",
+    image: "images/products/1000709004.jpg",
     category: "Pichwai"
   },
   {
@@ -128,7 +128,7 @@ const products = [
     priceINR: 55000,
     dimensions: "30 x 42",
     dimensionUnit: "inches",
-    image: "images/1000709005.jpg",
+    image: "images/products/1000709005.jpg",
     category: "Pichwai"
   },
   {
@@ -137,7 +137,7 @@ const products = [
     priceINR: 25000,
     dimensions: "20 x 26",
     dimensionUnit: "inches",
-    image: "images/1000709006.jpg",
+    image: "images/products/1000709006.jpg",
     category: "Pichwai"
   },
   {
@@ -146,7 +146,7 @@ const products = [
     priceINR: 15000,
     dimensions: "20 x 26",
     dimensionUnit: "inches",
-    image: "images/1000709007.jpg",
+    image: "images/products/1000709007.jpg",
     category: "Pichwai"
   },
   {
@@ -155,7 +155,7 @@ const products = [
     priceINR: 51000,
     dimensions: "42 x 30",
     dimensionUnit: "inches",
-    image: "images/1000709008.jpg",
+    image: "images/products/1000709008.jpg",
     category: "Pichwai"
   },
   {
@@ -164,7 +164,7 @@ const products = [
     priceINR: 70000,
     dimensions: "42 x 30",
     dimensionUnit: "inches",
-    image: "images/1000709009.jpg",
+    image: "images/products/1000709009.jpg",
     category: "Pichwai"
   },
   {
@@ -173,7 +173,7 @@ const products = [
     priceINR: 100000,
     dimensions: "42 x 30",
     dimensionUnit: "inches",
-    image: "images/1000709010.jpg",
+    image: "images/products/1000709010.jpg",
     category: "Pichwai"
   },
   {
@@ -182,7 +182,7 @@ const products = [
     priceINR: 80000,
     dimensions: "42 x 30",
     dimensionUnit: "inches",
-    image: "images/1000709011.jpg",
+    image: "images/products/1000709011.jpg",
     category: "Pichwai"
   },
   {
@@ -191,7 +191,7 @@ const products = [
     priceINR: 21000,
     dimensions: "24 x 32",
     dimensionUnit: "inches",
-    image: "images/1000709012.jpg",
+    image: "images/products/1000709012.jpg",
     category: "Pichwai"
   },
   {
@@ -200,7 +200,7 @@ const products = [
     priceINR: 31000,
     dimensions: "24 x 32",
     dimensionUnit: "inches",
-    image: "images/1000709013.jpg",
+    image: "images/products/1000709013.jpg",
     category: "Pichwai"
   },
   {
@@ -209,7 +209,7 @@ const products = [
     priceINR: 53000,
     dimensions: "22 x 30",
     dimensionUnit: "inches",
-    image: "images/1000709014.jpg",
+    image: "images/products/1000709014.jpg",
     category: "Pichwai"
   },
   {
@@ -218,7 +218,7 @@ const products = [
     priceINR: 35000,
     dimensions: "24 x 30",
     dimensionUnit: "inches",
-    image: "images/1000709015.jpg",
+    image: "images/products 1000709015.jpg",
     category: "Pichwai"
   },
   {
@@ -227,7 +227,7 @@ const products = [
     priceINR: 40000,
     dimensions: "24 x 30",
     dimensionUnit: "inches",
-    image: "images/1000709016.jpg",
+    image: "images/products/1000709016.jpg",
     category: "Pichwai"
   },
   {
@@ -236,7 +236,7 @@ const products = [
     priceINR: 37000,
     dimensions: "24 x 30",
     dimensionUnit: "inches",
-    image: "images/1000709017.jpg",
+    image: "images/products/1000709017.jpg",
     category: "Pichwai"
   },
   {
@@ -245,7 +245,7 @@ const products = [
     priceINR: 21000,
     dimensions: "24 x 30",
     dimensionUnit: "inches",
-    image: "images/1000709018.jpg",
+    image: "images/products/1000709018.jpg",
     category: "Pichwai"
   },
   {
@@ -254,7 +254,7 @@ const products = [
     priceINR: 47000,
     dimensions: "30 x 48",
     dimensionUnit: "inches",
-    image: "images/1000709019.jpg",
+    image: "images/products/1000709019.jpg",
     category: "Pichwai"
   }
 ];
