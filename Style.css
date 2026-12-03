@@ -1,4 +1,4 @@
-
+.
 /* Overall page design */
 * {
   box-sizing: border-box;
@@ -127,4 +127,68 @@ footer {
     padding: 18px;
   }
   }
+
+/* SHRI GOVIND ARTS PRODUCT GALLERY */
+
+#art-gallery {
+  padding: 40px 16px;
+  margin-top: 40px;
+  background: #faf7f0;
+  color: #29251f;
+}
+
+#art-gallery h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+#art-gallery > p {
+  text-align: center;
+  margin-bottom: 28px;
+  color: #6b6257;
+}
+
+#product-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.product-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #e8dfd2;
+}
+
+.product-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: contain;
+  background: #f5f1e9;
+  display: block;
+}
+
+.product-info {
+  padding: 16px;
+}
+
+.product-info h3 {
+  font-size: 18px;
+  margin: 0 0 10px;
+}
+
+.product-info p {
+  color: #71685d;
+  font-size: 14px;
+}
+
+.product-info strong {
+  font-size: 18px;
+  color: #79512c;
+}
+
 
